@@ -50,7 +50,7 @@ const Destination = () => {
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: "https://www.heritagejaipurtravels.com/" },
-      { "@type": "ListItem", position: 2, name: "Destinations", item: "https://www.heritagejaipurtravels.com/#destinations" },
+      { "@type": "ListItem", position: 2, name: "Destinations", item: "https://www.heritagejaipurtravels.com/destinations" },
       { "@type": "ListItem", position: 3, name: dest.name, item: `https://www.heritagejaipurtravels.com/destinations/${dest.slug}` },
     ],
   };
@@ -67,6 +67,7 @@ const Destination = () => {
 
       <LuxHero
         image={dest.heroImage}
+        imageAlt={dest.heroImageAlt}
         eyebrow={dest.heroEyebrow}
         title={dest.heroTitle}
         subtitle={dest.heroSubtitle}
@@ -328,8 +329,8 @@ const Destination = () => {
           />
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 max-w-5xl mx-auto">
             {[
-              { id: "heritage", label: "Heritage" },
-              { id: "cultural", label: "Cultural" },
+              { id: "royal", label: "Heritage" },
+              { id: "art", label: "Art & Crafts" },
               { id: "wildlife", label: "Wildlife" },
               { id: "desert", label: "Desert" },
               { id: "food", label: "Food" },
